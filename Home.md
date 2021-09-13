@@ -42,7 +42,7 @@ h.They are not a part of the final page that we build. Make the page as close as
 ![](https://github.com/sykhb/ICP3/blob/main/Documentation/4.jpeg)
 ![](https://github.com/sykhb/ICP3/blob/main/Documentation/5.jpeg)
 * I replaced placeholder images with new images and changed my name and designation on the webpage.
-* I chose the theme of the webpage to be apple products and I provided links about apple products such as iPhone, iPad, and apple watch.
+* I chose the theme of the webpage to be apple products and I provided links to the In-Class Programming Assignments of Web/Mobile Programming class Fall 2021.
 * Some of the code snippets are as follows:
 ![](https://github.com/sykhb/ICP3/blob/main/Documentation/6.jpeg)
 ![](https://github.com/sykhb/ICP3/blob/main/Documentation/7.jpeg)
