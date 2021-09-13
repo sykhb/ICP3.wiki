@@ -12,6 +12,14 @@ c.Hint: You can use a random number generator and conditional statements to buil
 * In this game, the player has five chances to be the winner, whoever gets the highest points will win the game.
 * The function compareInputs() is used to compare inputs given by the player and the computer and it checks whether they both are same or else compares who won the match.
 ### Output:
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/8.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/9.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/10.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/11.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/12.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/13.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/14.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/15.jpeg)
 
 * Below, I provided some of the code snippets for the rock paper scissors game:
 
@@ -27,9 +35,16 @@ g.Two colored squares and their respective hexadecimal numbers are given on the 
 h.They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.i.Mockup: Link to the mockup(in the case below image is not clear)
 
 * I implemented Bootstrap to design a responsive webpage, and here is how the interface appears.
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/1.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/2.jpeg)
 * When I enlarge or reduce the screen size, the page responds, and there is a vertical bar on the right side to scroll down to see the entire contents of the web page as shown below.
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/3.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/4.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/5.jpeg)
 * I replaced placeholder images with new images and changed my name and designation on the webpage.
 * I chose the theme of the webpage to be apple products and I provided links about apple products such as iPhone, iPad, and apple watch.
 * Some of the code snippets are as follows:
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/6.jpeg)
+![](https://github.com/sykhb/ICP3/blob/main/Documentation/7.jpeg)
 
 
